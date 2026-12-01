@@ -62,9 +62,11 @@ The Power BI dashboard has 3 pages.
 
 ### Key Factors
 ![Key Factors](dashboard/02_key_factors.png)
+<img width="773" height="431" alt="image" src="https://github.com/user-attachments/assets/da183479-6cba-4e88-8e90-689464821845" />
 
 ### Model Results
 ![Model Results](dashboard/03_model_results.png)
+<img width="774" height="435" alt="image" src="https://github.com/user-attachments/assets/1d6bc221-7a50-4a12-8c5e-b8f57e14c7c9" />
 
 ## Key Insights
 1. Debt-to-income ratio is the strongest factor for approval.

@@ -58,6 +58,7 @@ The Power BI dashboard has 3 pages.
 
 ### Overview
 ![Overview](dashboard/01_overview.png)
+<img width="770" height="435" alt="image" src="https://github.com/user-attachments/assets/5a19e20a-a839-43db-a580-ed8df4efafac" />
 
 ### Key Factors
 ![Key Factors](dashboard/02_key_factors.png)
